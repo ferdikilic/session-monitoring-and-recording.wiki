@@ -1,18 +1,16 @@
 Welcome to the session-monitoring-and-recording wiki!
 
 1.	Run ->mmc
-![run](https://ibb.co/Nr4shjd)
+[[https://i.ibb.co/XDwbBsr/image.png]]
  
 2.	File->add/remove snap.
-![](https://ibb.co/WKnnYbw)
+[[https://i.ibb.co/JknnMf4/image.png]]
  
 3.	Select and ADD Group Policy Object 
-![](https://ibb.co/FJN8k3S)
-
+[[https://i.ibb.co/mt1hrTL/image.png]]
 4.	User Configuration-> Windows Setting-> Scripts-> Double Click Logon
-![](https://ibb.co/G0LyksF)
+[[https://i.ibb.co/qdfK90x/image.png]]
  
 5.	Add->Browse-> select script name (session-monitoring-and-recording.bat)->ok
- 
-![](https://ibb.co/RB87QkF)
+[[https://i.ibb.co/HxZXGfS/image.png]]
 
