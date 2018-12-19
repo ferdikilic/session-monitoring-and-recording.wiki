@@ -11,6 +11,6 @@ Welcome to the session-monitoring-and-recording wiki!
 4.	User Configuration-> Windows Setting-> Scripts-> Double Click Logon
 [[https://i.ibb.co/qdfK90x/image.png]]
  
-5.	Add->Browse-> select script name (session-monitoring-and-recording.bat)->ok
+5.	Add->Browse-> select script name mail.bat and record.bat (session-monitoring-and-recording.bat)->ok
 [[https://i.ibb.co/HxZXGfS/image.png]]
 
