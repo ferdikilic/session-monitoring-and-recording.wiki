@@ -1,5 +1,5 @@
 Welcome to the session-monitoring-and-recording wiki!
-
+                *Required: Install VLC Player*
 1.	Run ->mmc
 [[https://i.ibb.co/XDwbBsr/image.png]]
  
